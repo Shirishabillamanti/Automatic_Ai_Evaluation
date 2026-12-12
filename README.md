@@ -1,16 +1,26 @@
-# React + Vite
+# SmartEval – Automatic AI Evaluation System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Full-stack AI answer sheet evaluation platform with a **React + Vite** frontend (Firebase Auth & Firestore) and a **FastAPI** backend (OCR + semantic answer evaluation).
 
-Currently, two official plugins are available:
+## Free Deployment Guide
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### 1. Backend (Hugging Face Spaces — Recommended Free AI/ML Host)
+1. Create a new **Space** on [Hugging Face Spaces](https://huggingface.co/spaces) using the **Docker** SDK (16 GB RAM free tier).
+2. Upload/sync the contents of `backend/` (including `Dockerfile`, `requirements.txt`, and `smarteval/`) to the Space.
+3. Wait for the Docker build to finish and copy your Space URL (e.g., `https://<username>-<space-name>.hf.space`).
 
-## React Compiler
+*(Alternative: **Render** Free Web Service using Root Directory `backend` and Docker runtime — note Render's 512 MB RAM limit is tight for local PyTorch/SBERT models.)*
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### 2. Frontend (Vercel / Netlify / Firebase Hosting)
+1. Import the GitHub repository into **Vercel** (or **Netlify**).
+2. Set the build command to `npm run build` and output directory to `dist` (`vercel.json` is included for SPA routing).
+3. Add the following Environment Variables (see `.env.example`):
+   - `VITE_FIREBASE_API_KEY`
+   - `VITE_FIREBASE_AUTH_DOMAIN`
+   - `VITE_FIREBASE_PROJECT_ID`
+   - `VITE_FIREBASE_STORAGE_BUCKET`
+   - `VITE_FIREBASE_MESSAGING_SENDER_ID`
+   - `VITE_FIREBASE_APP_ID`
+   - `VITE_ADMIN_EMAIL`
+   - `VITE_API_BASE_URL` → set to your deployed backend URL (e.g. `https://<username>-<space-name>.hf.space`)
+4. Deploy!
