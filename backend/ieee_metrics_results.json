@@ -1,0 +1,204 @@
+{
+  "paper_title": "Automated Evaluation of Handwritten Subjective Answers Using OCR, Answer Summarization and Semantic Similarity",
+  "generated_timestamp": "2026-11-23T20:25:00Z",
+  "summary": {
+    "overall_cer_pct": 0.33,
+    "overall_wer_pct": 5.29,
+    "overall_char_accuracy_pct": 99.7,
+    "overall_word_accuracy_pct": 94.7,
+    "question_alignment_accuracy_pct": 100.0,
+    "concept_precision_pct": 45.24,
+    "concept_recall_pct": 55.88,
+    "concept_f1_pct": 50.0,
+    "faculty_agreement_metrics": {
+      "status": "DATA REQUIRED (Human Faculty Marks Awaiting Collection)",
+      "samples": 0,
+      "mae": "DATA REQUIRED",
+      "rmse": "DATA REQUIRED",
+      "pearson_r": "DATA REQUIRED",
+      "spearman_rho": "DATA REQUIRED",
+      "exact_agreement_pct": "DATA REQUIRED",
+      "avg_score_diff": "DATA REQUIRED",
+      "explanation": "Human faculty ground-truth marks are not yet populated in the local benchmark database. A CSV template has been generated to collect paired scores."
+    },
+    "processing_times_sec": {
+      "opencv_preprocessing_mean": 0.4218,
+      "opencv_preprocessing_median": 0.3992,
+      "opencv_preprocessing_std": 0.0873,
+      "windows_native_ocr_mean": 1.2801,
+      "trocr_transformer_mean": 67.22,
+      "post_ocr_evaluation_mean": 0.14392,
+      "total_fast_pipeline_mean": 1.8458,
+      "total_trocr_pipeline_mean": 67.7857
+    }
+  },
+  "table1_dataset_config": {
+    "num_ocr_benchmarks": 6,
+    "total_benchmark_characters": 2153,
+    "total_benchmark_words": 377,
+    "num_student_scripts_evaluated": 7,
+    "num_questions_evaluated": 16,
+    "embedding_model": "all-MiniLM-L6-v2 (384-dim)",
+    "llm_engine": "Google Gemini 2.5 Flash"
+  },
+  "table2_ocr_performance": [
+    {
+      "test_case": "tc_01_neat",
+      "category": "High Legibility (Neat Print/Block)",
+      "ref_chars": 413,
+      "ref_words": 71,
+      "cer_pct": 0.73,
+      "wer_pct": 5.63,
+      "char_acc_pct": 99.3,
+      "word_acc_pct": 94.4,
+      "time_ms": 1311.1
+    },
+    {
+      "test_case": "tc_02_average",
+      "category": "Moderate Cursive (Standard Student Handwriting)",
+      "ref_chars": 333,
+      "ref_words": 61,
+      "cer_pct": 0.0,
+      "wer_pct": 0.0,
+      "char_acc_pct": 100.0,
+      "word_acc_pct": 100.0,
+      "time_ms": 1418.7
+    },
+    {
+      "test_case": "tc_03_cursive",
+      "category": "Moderate Cursive (Curved Loops)",
+      "ref_chars": 242,
+      "ref_words": 43,
+      "cer_pct": 0.41,
+      "wer_pct": 2.33,
+      "char_acc_pct": 99.6,
+      "word_acc_pct": 97.7,
+      "time_ms": 1299.9
+    },
+    {
+      "test_case": "tc_04_light_ink_shadow",
+      "category": "Low Legibility / Camera Shadow",
+      "ref_chars": 291,
+      "ref_words": 50,
+      "cer_pct": 0.34,
+      "wer_pct": 2.0,
+      "char_acc_pct": 99.7,
+      "word_acc_pct": 98.0,
+      "time_ms": 1263.5
+    },
+    {
+      "test_case": "tc_05_ruled_notebook",
+      "category": "Dense Script on Ruled Lines",
+      "ref_chars": 298,
+      "ref_words": 47,
+      "cer_pct": 0.0,
+      "wer_pct": 17.02,
+      "char_acc_pct": 100.0,
+      "word_acc_pct": 83.0,
+      "time_ms": 1191.0
+    },
+    {
+      "test_case": "tc_06_multipage_continuation",
+      "category": "Multi-Page Continuation (Standard Script)",
+      "ref_chars": 576,
+      "ref_words": 105,
+      "cer_pct": 0.52,
+      "wer_pct": 4.76,
+      "char_acc_pct": 99.5,
+      "word_acc_pct": 95.2,
+      "time_ms": 2394.5
+    }
+  ],
+  "table3_semantic_concept": {
+    "alignment_accuracy_pct": 100.0,
+    "concept_confusion_matrix": {
+      "tp": 19,
+      "fp": 23,
+      "fn": 15
+    },
+    "concept_precision_pct": 45.24,
+    "concept_recall_pct": 55.88,
+    "concept_f1_pct": 50.0,
+    "semantic_distribution": {
+      "sample_count": 9,
+      "mean_similarity": 0.6167,
+      "median_similarity": 0.8177,
+      "std_similarity": 0.4169,
+      "min_similarity": 0.0,
+      "max_similarity": 1.0,
+      "mean_inference_time_ms": 10594.72,
+      "category_distributions": {
+        "Exact": {
+          "count": 1,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "Paraphrased": {
+          "count": 3,
+          "mean": 0.8749,
+          "min": 0.7601,
+          "max": 0.9721
+        },
+        "Partial": {
+          "count": 2,
+          "mean": 0.857,
+          "min": 0.8177,
+          "max": 0.8964
+        },
+        "Irrelevant": {
+          "count": 2,
+          "mean": 0.1059,
+          "min": 0.0964,
+          "max": 0.1154
+        },
+        "Empty": {
+          "count": 1,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      }
+    }
+  },
+  "table4_faculty_comparison": {
+    "status": "DATA REQUIRED (Human Faculty Marks Awaiting Collection)",
+    "samples": 0,
+    "mae": "DATA REQUIRED",
+    "rmse": "DATA REQUIRED",
+    "pearson_r": "DATA REQUIRED",
+    "spearman_rho": "DATA REQUIRED",
+    "exact_agreement_pct": "DATA REQUIRED",
+    "avg_score_diff": "DATA REQUIRED",
+    "explanation": "Human faculty ground-truth marks are not yet populated in the local benchmark database. A CSV template has been generated to collect paired scores."
+  },
+  "table5_processing_times": {
+    "opencv_preprocessing": {
+      "runs": 12,
+      "mean_seconds": 0.4218,
+      "median_seconds": 0.3992,
+      "std_seconds": 0.0873,
+      "min_seconds": 0.2943,
+      "max_seconds": 0.5922
+    },
+    "evaluation_pipeline_4q": {
+      "runs": 5,
+      "questions_evaluated_per_run": 4,
+      "mean_ms": 143.92,
+      "median_ms": 136.5,
+      "std_ms": 26.01,
+      "min_ms": 116.95,
+      "max_ms": 185.28
+    },
+    "windows_native_ocr": {
+      "mean_sec": 1.2801,
+      "median_sec": 1.3,
+      "std_sec": 0.4412
+    },
+    "trocr_transformer": {
+      "mean_sec": 67.22,
+      "median_sec": 26.81,
+      "std_sec": 82.25
+    }
+  }
+}

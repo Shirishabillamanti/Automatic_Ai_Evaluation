@@ -1,0 +1,8 @@
+Test Case ID,Handwriting Style Category,Reference Characters,Reference Words,CER (%),WER (%),Character Accuracy (%),Word Accuracy (%)
+tc_01_neat,High Legibility (Neat Print/Block),413,71,0.73%,5.63%,99.30%,94.40%
+tc_02_average,Moderate Cursive (Standard Student Handwriting),333,61,0.00%,0.00%,100.00%,100.00%
+tc_03_cursive,Moderate Cursive (Curved Loops),242,43,0.41%,2.33%,99.60%,97.70%
+tc_04_light_ink_shadow,Low Legibility / Camera Shadow,291,50,0.34%,2.00%,99.70%,98.00%
+tc_05_ruled_notebook,Dense Script on Ruled Lines,298,47,0.00%,17.02%,100.00%,83.00%
+tc_06_multipage_continuation,Multi-Page Continuation (Standard Script),576,105,0.52%,4.76%,99.50%,95.20%
+OVERALL AVERAGE,All Handwriting Categories,2153,377,0.33%,5.29%,99.70%,94.70%

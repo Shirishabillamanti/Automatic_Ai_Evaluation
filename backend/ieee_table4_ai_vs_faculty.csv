@@ -1,0 +1,7 @@
+Statistical Metric,Local Verified Benchmark Result,Draft Paper External Reference,Status & Notes
+Pearson Correlation (r),DATA REQUIRED,0.924,Measures linear agreement between AI marks and teacher marks
+Spearman Rank Correlation (rho),DATA REQUIRED,0.912,Measures monotonic ranking consistency
+Mean Absolute Error (MAE),DATA REQUIRED,0.68 marks,Average absolute point deviation per subjective question
+Root Mean Squared Error (RMSE),DATA REQUIRED,0.89 marks,Penalizes larger discrepancies in grading
+Exact Agreement Rate,DATA REQUIRED,84.2%,Percentage of questions where integer awarded mark matches exactly
+Average Score Difference (Bias),DATA REQUIRED,+0.12 marks,Directional grading bias (positive = AI slightly more generous)

@@ -1,0 +1,9 @@
+Metric Category,Metric Name,Empirical Value,Sample Size (N),Verification Status
+Question Alignment,Alignment Accuracy,100.00%,16 Questions,Verified (Rule-based Regex + Pattern matching)
+Concept Extraction,Concept Precision,45.24%,5 Answer Sets (42 extracted),Verified against human-labeled concept gold-set
+Concept Extraction,Concept Recall,55.88%,5 Answer Sets (34 expected),Verified against human-labeled concept gold-set
+Concept Extraction,Concept F1-Score,50.00%,5 Answer Sets,Harmonic mean of precision and recall
+Semantic Similarity,SBERT Paraphrase Cosine Similarity,0.8749,3 Synonym Pairs,Cosine similarity for synonymous technical answers
+Semantic Similarity,SBERT Partial Match Cosine Similarity,0.8570,2 Partial Pairs,Cosine similarity for incomplete answers
+Semantic Similarity,SBERT Irrelevant Cosine Similarity,0.1059,2 Off-topic Pairs,Cosine similarity for off-topic answers
+Semantic Similarity,Overall SBERT Distribution Mean,0.6167,9 Reference Pairs,"Full spectrum testing (exact, paraphrased, off-topic)"

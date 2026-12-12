@@ -1,0 +1,10 @@
+Parameter / Component,Experimental Configuration,Sample Size / Scope,Notes
+Target Domain,Computer Science Subjective Examinations,GIET University Syllabus,"DBMS, OS, Data Structures, Networks"
+Handwritten Answer Test Cases,6 Verified Ground-Truth Benchmark Cases,"6 Cases (2153 chars, 377 words)","Cursive, print, slanted, ruled-paper"
+Full Answer Sheet Submissions,7 Multi-page Student Submissions,16 Evaluated Questions,Real uploaded answer sheets
+Image Preprocessing Engine,OpenCV 4.10.0 Pipeline,12 Repetitions,"Resize, Grayscale, Bilateral, CLAHE, Otsu, Deskew"
+Primary Fast OCR Engine,Windows Native WinRT OCR,English Language Pack,Sub-second offline local OCR
+High-Precision OCR Engine,Microsoft TrOCR Large Stage-1,Hugging Face Transformers,Vision Transformer for handwritten text
+Semantic Embedding Model,Sentence-BERT (all-MiniLM-L6-v2),384-dimensional dense vectors,Cosine similarity calculation
+Expected Answer & Concept Model,Google Gemini 2.5 Flash,Strict System Prompts & Temperature 0.2,"Automatic key concepts, scoring rubrics"
+Evaluation Metrics Architecture,Three-Tier Rubric Matrix,Keyword + SBERT + Concept,Objective scoring with teacher override

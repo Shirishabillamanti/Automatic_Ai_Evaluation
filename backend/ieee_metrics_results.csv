@@ -1,0 +1,18 @@
+Section,Metric,Measured Value,Units,Verification Status
+OCR Performance,Character Error Rate (CER),0.33,%,Verified (Levenshtein)
+OCR Performance,Word Error Rate (WER),5.29,%,Verified (Levenshtein)
+OCR Performance,Character Accuracy,99.70,%,Verified (Levenshtein)
+OCR Performance,Word Accuracy,94.70,%,Verified (Levenshtein)
+Evaluation Accuracy,Question Alignment Accuracy,100.00,%,Verified (Rule-based Mapping)
+Concept Extraction,Concept Precision,45.24,%,Verified against Ground-Truth Annotations
+Concept Extraction,Concept Recall,55.88,%,Verified against Ground-Truth Annotations
+Concept Extraction,Concept F1-Score,50.00,%,Verified against Ground-Truth Annotations
+Faculty Agreement,Pearson Correlation (r),DATA REQUIRED,-,DATA REQUIRED (Human Faculty Marks Awaiting Collection)
+Faculty Agreement,Spearman Rank Correlation (rho),DATA REQUIRED,-,DATA REQUIRED (Human Faculty Marks Awaiting Collection)
+Faculty Agreement,Mean Absolute Error (MAE),DATA REQUIRED,marks,DATA REQUIRED (Human Faculty Marks Awaiting Collection)
+Faculty Agreement,Root Mean Squared Error (RMSE),DATA REQUIRED,marks,DATA REQUIRED (Human Faculty Marks Awaiting Collection)
+Latency,OpenCV Preprocessing Time,0.4218,seconds/page,Empirical Measurement (N=12)
+Latency,Windows Native OCR Time,1.2801,seconds/page,Empirical Measurement (N=6)
+Latency,TrOCR Transformer Time,67.2200,seconds/page,Empirical Measurement (N=5)
+Latency,Post-OCR Evaluation Time,0.1439,seconds/4-questions,Empirical Measurement (N=5)
+Latency,Total System Latency (Fast Config),1.8458,seconds/sheet,Empirical Measurement

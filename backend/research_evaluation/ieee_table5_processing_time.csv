@@ -1,0 +1,7 @@
+Pipeline Subsystem / Module,Execution Method / Hardware,Mean Latency (s),Median Latency (s),Standard Deviation (s),Throughput (Sheets/Min)
+OpenCV Image Preprocessing,Multi-pass OpenCV (CPU),0.4218s,0.3992s,0.0873s,142.2
+Windows Native WinRT OCR,Local WinRT Windows API,1.2801s,1.3000s,0.4412s,46.9
+Microsoft TrOCR (Transformer),PyTorch ViT Large (CPU),67.2200s,26.8100s,82.2500s,0.89
+Evaluation Pipeline (4 Questions),FastAPI + SBERT (Local CPU),0.1439s,0.1365s,0.0260s,416.9 (Batches)
+End-to-End Pipeline (WinRT Config),Preprocess + WinRT + Evaluate,1.8458s,1.8357s,0.4500s,32.5
+End-to-End Pipeline (TrOCR Config),Preprocess + TrOCR + Evaluate,67.7857s,27.3457s,82.2500s,0.89

@@ -1,0 +1,62 @@
+[
+  {
+    "sample_id": "SAMPLE-1",
+    "name": "Java Features Answer Sheet (Blue Pen, Ruled Paper)",
+    "dimensions": "1086x1448",
+    "duration_sec": 229.16,
+    "lines": 61,
+    "words": 249,
+    "confidence": 92.0,
+    "quality": 95.0,
+    "unclear_count": 3,
+    "full_text": "programming .\nava\nMax. Marks : 20\nTime : 1 Hour .\n5 Marks\nExplain the features of Java .\nJava is a high-level , object-oriented programming language ...\ninsi\nIts features are :\nSimple : Easy to learn .\n( Object-oriented : Uses classes and objects ...\n( O. Platform Independent : Runs on any OS.\nO. Secure : Provides security\nfeatures .\n( Robert : Handles errors . \"\nWhat is inheritance ? Explain its\n5 Marks .\nwith an example .\n2\n\" Inheritance is the process of acquiring the properties and\ninsi\nI methods of one class into another class .\nexample :\nSingle Inheritance\nclass Animal f void eat (\n0 Multilevel Inheritance\nystem , out - println ( \" Eating\n0 Hierarchical Inheritance\nAnimal\nclass . Dog extends\nI Explain the difference between TDK , JRE and JVM.\n5 Marks .\n3\ni Java Development Kit - used to develop and run p\ninsi\nirarms .\nIRE : Java Runtime Environment - provides environment to ru\nrun programs .\n. JVM : Java Virtual Machine - executes bytecode .\n1 Explain method overloading and method :\noverridden .\nwith\n4\nsuitable examples .\n5 Marks .\nMethod Overloading\nans :\nSame method name , dif\nerent parameters .\nexample\nvoid show ( int a )\nvoid show ( String\ns\nMethod Overriding\nhild class provides its\nown implementation .\nexample\nclass Animal f void sound (\nstands Animal\nclass do\nvoid sound ."
+  },
+  {
+    "sample_id": "SAMPLE-2",
+    "name": "OS & Paging Concepts (Black Ink, Technical Definitions)",
+    "dimensions": "1600x1200",
+    "duration_sec": 48.57,
+    "lines": 8,
+    "words": 83,
+    "confidence": 92.0,
+    "quality": 95.0,
+    "unclear_count": 0,
+    "full_text": "Operating Systems Examination\nQ1 : What is Paging in OS ?\n2 . Paging is a memory management scheme that eliminates contiguous allocation ...\nIt divides physical memory into fixed-sized blocks called frames .\n2 Logical memory is divided into blocks of the same size called pages .\nQ2 : What is Virtual Memory ?\n2 Virtual memory allows execution of processes that are not completely in memory .\nAt provides an illusion of a very large main memory using secondary storage ."
+  },
+  {
+    "sample_id": "SAMPLE-3",
+    "name": "Process Control Block & Scheduling (Compact Handwriting)",
+    "dimensions": "1400x1800",
+    "duration_sec": 26.81,
+    "lines": 4,
+    "words": 20,
+    "confidence": 92.0,
+    "quality": 95.0,
+    "unclear_count": 0,
+    "full_text": "Q1. Explain OS.\nOS manages CPU and memory .\nQ2 . What is PCB ?\nPCB holds process state ."
+  },
+  {
+    "sample_id": "SAMPLE-4",
+    "name": "Process vs Thread Answer (Small Cursive)",
+    "dimensions": "850x600",
+    "duration_sec": 21.48,
+    "lines": 2,
+    "words": 20,
+    "confidence": 92.0,
+    "quality": 95.0,
+    "unclear_count": 0,
+    "full_text": "QL. A process has its own address space and PCB.\nA thread is a lightweight unit within a process ."
+  },
+  {
+    "sample_id": "SAMPLE-5",
+    "name": "OS Concepts Subjective Answer (Mixed Style)",
+    "dimensions": "850x1200",
+    "duration_sec": 10.08,
+    "lines": 1,
+    "words": 4,
+    "confidence": 92.0,
+    "quality": 95.0,
+    "unclear_count": 0,
+    "full_text": "PDF Document : original-upload_pdf"
+  }
+]

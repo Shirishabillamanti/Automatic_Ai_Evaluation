@@ -1,0 +1,60 @@
+{
+  "preprocessing_latency": {
+    "runs": 12,
+    "mean_seconds": 0.4218,
+    "median_seconds": 0.3992,
+    "std_seconds": 0.0873,
+    "min_seconds": 0.2943,
+    "max_seconds": 0.5922
+  },
+  "semantic_similarity": {
+    "sample_count": 9,
+    "mean_similarity": 0.6167,
+    "median_similarity": 0.8177,
+    "std_similarity": 0.4169,
+    "min_similarity": 0.0,
+    "max_similarity": 1.0,
+    "mean_inference_time_ms": 10594.72,
+    "category_distributions": {
+      "Exact": {
+        "count": 1,
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "Paraphrased": {
+        "count": 3,
+        "mean": 0.8749,
+        "min": 0.7601,
+        "max": 0.9721
+      },
+      "Partial": {
+        "count": 2,
+        "mean": 0.857,
+        "min": 0.8177,
+        "max": 0.8964
+      },
+      "Irrelevant": {
+        "count": 2,
+        "mean": 0.1059,
+        "min": 0.0964,
+        "max": 0.1154
+      },
+      "Empty": {
+        "count": 1,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    }
+  },
+  "evaluation_pipeline_latency": {
+    "runs": 5,
+    "questions_evaluated_per_run": 4,
+    "mean_ms": 143.92,
+    "median_ms": 136.5,
+    "std_ms": 26.01,
+    "min_ms": 116.95,
+    "max_ms": 185.28
+  }
+}
